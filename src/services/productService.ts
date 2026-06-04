@@ -12,11 +12,13 @@ export const getProductById = async (productId: number, userId: number) => {
     include: {
       colors: {
         select: {
+          stock:true,
           color: true,
         },
       },
       sizes: {
         select: {
+        stock:true,
           size: true,
         },
       },
